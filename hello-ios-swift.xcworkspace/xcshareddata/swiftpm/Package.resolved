@@ -1,0 +1,23 @@
+{
+  "pins" : [
+    {
+      "identity" : "ios-client-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/launchdarkly/ios-client-sdk.git",
+      "state" : {
+        "revision" : "642950b0bd43628bb1cdfcbafc804c2c42af6b01",
+        "version" : "11.9.0"
+      }
+    },
+    {
+      "identity" : "swift-eventsource",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/LaunchDarkly/swift-eventsource.git",
+      "state" : {
+        "revision" : "430a39e5ac704650f9b42913b9dfc2aebb67dcf1",
+        "version" : "3.4.0"
+      }
+    }
+  ],
+  "version" : 3
+}
